@@ -1,0 +1,9 @@
+device_id,user,platform,os_version,encrypted,jailbroken,enrolled
+MD-001,ali.ahmed,iOS,17.2,yes,no,yes
+MD-002,sara.khan,iOS,16.7,yes,no,yes
+MD-003,usman.tariq,Android,14,yes,no,yes
+MD-004,hina.raza,Android,13,yes,no,yes
+MD-005,bilal.hussain,iOS,17.1,no,no,yes
+MD-006,fatima.zahra,Android,14,yes,yes,yes
+MD-007,ayesha.noor,iOS,17.4,yes,no,no
+MD-008,usman.ali,Android,14,yes,no,yes
